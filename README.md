@@ -76,7 +76,7 @@ Wstęp do uczenia maszynowego skład się z:
   <tr>
     <td>02-12<br>03-12</td>
     <td>9</td>
-    <td>Selekcja zmiennych, PCA, komitety klasyfikatorów - idea + RF</td>
+    <td><a href="https://github.com/kozaka93/2026Z-MachineLearning/tree/main/labs/lab09">Selekcja zmiennych, PCA, komitety klasyfikatorów - idea + RF</a></td>
     <td></td>
   </tr>
   <tr>
