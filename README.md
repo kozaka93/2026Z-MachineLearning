@@ -88,26 +88,26 @@ Wstęp do uczenia maszynowego skład się z:
   <tr>
     <td>16-12<br>17-12</td>
     <td>11</td>
-    <td>Analiza skupień: wstęp, k-średnich, metody hierarchiczne - idea</td>
+    <td>Powrót do komitetów klasyfikatorów</td>
     <td></td>
   </tr>
   <tr>
     <td>23-12<br>07-01</td>
     <td>12</td>
-    <td>Analiza skupień: metody oceny jakości podziału, metody hierachiczne</td>
+    <td>Analiza skupień: wstęp, k-średnich, metody hierarchiczne - idea, metody oceny jakości podziału</td>
     <td></td>
   </tr>
   <tr>
     <td>13-01<br>14-01</td>
     <td>13</td>
     <td>Analiza skupień: metody hierarchiczne, DBSCAN</td>
-    <td>P1 Oddanie (28p)</td>
+    <td></td>
   </tr>
   <tr>
     <td>20-01<br>21-01</td>
     <td>14</td>
     <td>Sieci neuronowe</td>
-    <td></td>
+    <td>P1 Oddanie (28p)</td>
   </tr>
   <tr>
     <td>27-01<br>28-01</td>
