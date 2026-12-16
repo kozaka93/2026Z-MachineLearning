@@ -88,7 +88,7 @@ Wstęp do uczenia maszynowego skład się z:
   <tr>
     <td>16-12<br>17-12</td>
     <td>11</td>
-    <td>Powrót do komitetów klasyfikatorów</td>
+    <td><a href="https://github.com/kozaka93/2026Z-MachineLearning/tree/main/labs/lab11">Powrót do komitetów klasyfikatorów</a></td>
     <td></td>
   </tr>
   <tr>
