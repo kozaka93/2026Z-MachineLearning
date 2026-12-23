@@ -94,7 +94,7 @@ Wstęp do uczenia maszynowego skład się z:
   <tr>
     <td>23-12<br>07-01</td>
     <td>12</td>
-    <td>Analiza skupień: wstęp, k-średnich, metody hierarchiczne - idea, metody oceny jakości podziału</td>
+    <td><a href="https://github.com/kozaka93/2026Z-MachineLearning/tree/main/labs/lab12">Analiza skupień: wstęp, k-średnich</a></td>
     <td></td>
   </tr>
   <tr>
